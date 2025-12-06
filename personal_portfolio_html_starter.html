@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Data Analyst Portfolio</title>
+  <meta name="description" content="Portfolio — Data analyst projects, resume and contact" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --accent:#06b6d4; /* teal */
+      --glass: rgba(255,255,255,0.03);
+      --radius:12px;
+      --max-width:1100px;
+      color-scheme: dark;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071021 0%,var(--bg) 100%);color:#e6eef6}
+    .container{max-width:var(--max-width);margin:0 auto;padding:32px}
+
+    /* header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{
+      width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;color:#021018
+    }
+    nav{display:flex;gap:14px;align-items:center}
+    a.btn{padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600;background:transparent;border:1px solid rgba(255,255,255,0.06)}
+    a.cta{background:linear-gradient(90deg,var(--accent),#8b5cf6);color:#021018;border:none}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;padding:28px 0}
+    .intro h1{font-size:40px;margin:0 0 8px 0;line-height:1.05}
+    .intro p{color:var(--muted);margin:0 0 18px}
+    .meta{display:flex;gap:12px;flex-wrap:wrap}
+    .badge{background:var(--glass);padding:8px 10px;border-radius:999px;font-weight:600;color:var(--muted);border:1px solid rgba(255,255,255,0.02)}
+
+    /* card */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    /* projects */
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:20px}
+    .project{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));border:1px solid rgba(255,255,255,0.02)}
+    .project h3{margin:8px 0 6px;font-size:16px}
+    .project p{margin:0;color:var(--muted);font-size:13px}
+    .project .tags{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.02);color:var(--muted)}
+
+    /* skills & contact */
+    .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+    .skill-list{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{padding:10px 12px;border-radius:10px;background:rgba(255,255,255,0.02);font-weight:600}
+
+    footer{margin-top:32px;padding:20px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .logo{width:40px;height:40px}
+      .container{padding:20px}
+      nav{display:none}
+      header{gap:10px}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .right{display:flex;gap:8px;align-items:center}
+    .download{font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">YA</div>
+        <div>
+          <div style="font-weight:700">Yogesh Magar</div>
+          <div class="muted" style="font-size:13px">Data Analyst • SQL | Python | Power BI</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#about">About</a>
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+        <a class="btn cta" href="#resume">Resume</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="intro card">
+        <h1>Hi — I’m Yogesh, a data analyst who builds insight-driven dashboards.</h1>
+        <p>I turn messy data into clear stories using SQL, Python and Power BI. I build reports and automate analyses that help teams make confident decisions.</p>
+        <div class="meta">
+          <div class="badge">Open to work</div>
+          <div class="badge">Looking for: Entry / Junior Data Analyst roles</div>
+          <div class="badge">Location: India</div>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px">
+          <a class="btn cta" href="#projects">View projects</a>
+          <a class="btn" href="#contact">Let’s talk</a>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin:0 0 8px 0">Snapshot</h3>
+        <p class="muted" style="margin:0 0 12px">Skills, quick stats and contact</p>
+        <div style="display:flex;gap:8px;flex-direction:column">
+          <div style="display:flex;justify-content:space-between"><div class="muted">Experience</div><div>Data analyst internship</div></div>
+          <div style="display:flex;justify-content:space-between"><div class="muted">Tools</div><div>SQL · Python · Power BI · Excel</div></div>
+          <div style="display:flex;justify-content:space-between"><div class="muted">Education</div><div>Bachelor’s / Diploma (your uni)</div></div>
+          <div style="display:flex;justify-content:space-between"><div class="muted">Email</div><div>you@example.com</div></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects">
+      <h2 style="margin:0 0 8px 0">Selected projects</h2>
+      <p class="muted" style="margin:0 0 16px">A few projects showing data cleaning, analysis, dashboards and automation.</p>
+
+      <div class="projects-grid">
+        <!-- Replace these cards with your projects. Add images/screenshots and links to GitHub or live demos -->
+        <article class="project card">
+          <img src="https://via.placeholder.com/600x300?text=Project+1" alt="Project 1 screenshot" style="width:100%;height:120px;object-fit:cover;border-radius:8px">
+          <h3>School Payments Dashboard</h3>
+          <p class="muted">Built Power BI dashboard to track payments, trips and meal orders; reduced reconciliation time by X%.</p>
+          <div class="tags">
+            <span class="tag">Power BI</span>
+            <span class="tag">SQL</span>
+            <span class="tag">ETL</span>
+          </div>
+        </article>
+
+        <article class="project card">
+          <img src="https://via.placeholder.com/600x300?text=Project+2" alt="Project 2" style="width:100%;height:120px;object-fit:cover;border-radius:8px">
+          <h3>Customer Churn Analysis</h3>
+          <p class="muted">Performed feature engineering and logistic regression to identify churn drivers; created dashboard for stakeholders.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Modeling</span>
+          </div>
+        </article>
+
+        <article class="project card">
+          <img src="https://via.placeholder.com/600x300?text=Project+3" alt="Project 3" style="width:100%;height:120px;object-fit:cover;border-radius:8px">
+          <h3>Sales ETL & Reporting</h3>
+          <p class="muted">Automated daily ETL with SQL queries and generated executive summary report in Excel / Google Sheets.</p>
+          <div class="tags">
+            <span class="tag">SQL</span>
+            <span class="tag">Excel</span>
+            <span class="tag">Automation</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <div class="cols">
+      <section class="card">
+        <h3 style="margin-top:0">Skills</h3>
+        <div class="skill-list">
+          <div class="skill">SQL (MySQL, Postgres)</div>
+          <div class="skill">Python (pandas, matplotlib)</div>
+          <div class="skill">Power BI / Tableau</div>
+          <div class="skill">Excel — VLOOKUP, PivotTables</div>
+          <div class="skill">Data Cleaning & EDA</div>
+          <div class="skill">Dashboarding</div>
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h3 style="margin-top:0">Contact</h3>
+        <p class="muted">Interested in working together or want to see project code? Send a message or download my resume.</p>
+        <form onsubmit="event.preventDefault();alert('Replace this with connection to email or form backend');" style="display:flex;flex-direction:column;gap:8px;margin-top:12px">
+          <input placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+          <input placeholder="Your email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+          <textarea placeholder="Message" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;min-height:100px"></textarea>
+          <div style="display:flex;gap:8px">
+            <button class="btn cta" type="submit">Send message</button>
+            <a class="btn" href="#resume">Download resume</a>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <footer>
+      Built with ♥ • <span class="muted">© "Your Name" — replace this</span>
+    </footer>
+
+  </div>
+
+  <script>
+    // Small JS helpers: keyboard accessibility and placeholder behaviours.
+    document.addEventListener('keydown', e => {
+      if(e.key === 'Escape') {
+        // close modals if you add them later
+      }
+    });
+
+    // TODO: Replace placeholders with your real data and project links.
+  </script>
+</body>
+</html>
